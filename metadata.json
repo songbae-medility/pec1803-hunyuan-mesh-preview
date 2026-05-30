@@ -1,0 +1,49 @@
+{
+  "seed": 7766,
+  "shape_model": "tencent/Hunyuan3D-2mv/hunyuan3d-dit-v2-mv",
+  "texture_model": "tencent/Hunyuan3D-2.1/hunyuan3d-paintpbr-v2-1",
+  "input_front": "/workspace/inputs/7766_hunyuan_views/front_rgba.png",
+  "input_back": "/workspace/inputs/7766_hunyuan_views/back_rgba.png",
+  "preprocessed_front": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/input_front_rgba.png",
+  "preprocessed_back": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/input_back_rgba.png",
+  "outputs": {
+    "front_rgba": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/input_front_rgba.png",
+    "back_rgba": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/input_back_rgba.png",
+    "white_obj": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/white_mesh.obj",
+    "white_glb": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/white_mesh.glb",
+    "textured_obj": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/textured_mesh.obj",
+    "textured_glb": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/textured_mesh.glb",
+    "metadata": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/metadata.json"
+  },
+  "textures": {
+    "albedo": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/textured_mesh.jpg",
+    "metallic": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/textured_mesh_metallic.jpg",
+    "roughness": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/textured_mesh_roughness.jpg",
+    "metallicRoughness": "mr_combined.png"
+  },
+  "timings": {
+    "load_shape_model_sec": 25.789578914642334,
+    "shape_generation_sec": 67.48626232147217,
+    "load_texture_model_sec": 20.38710308074951,
+    "texture_generation_sec": 534.2512097358704,
+    "total_sec": 650.7979543209076
+  },
+  "gpu": {
+    "device_name": "NVIDIA GB10",
+    "telemetry_csv": "/workspace/generated/hunyuan/7766_hunyuan3d_mv/gpu_telemetry.csv",
+    "max_memory_allocated_mb": 26669.893,
+    "max_memory_reserved_mb": 41240.0
+  },
+  "validation": {
+    "white_glb": {
+      "geometry_count": 1,
+      "vertices": 76722,
+      "faces": 153444
+    },
+    "textured_glb": {
+      "geometry_count": 1,
+      "vertices": 112280,
+      "faces": 153444
+    }
+  }
+}
